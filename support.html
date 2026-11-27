@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート｜Second Thought</title>
+<meta name="description" content="Second Thought のサポートとよくある質問">
+<style>
+  :root {
+    --bg: #F1F1FB; --card: #FFFFFF; --ink: #0F0F12; --soft: #62626B; --faint: #6F6F7A;
+    --line: #E7E7EA; --accent: #5B5BD6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121218; --card: #1C1C24; --ink: #F2F2F5; --soft: #B4B4BE; --faint: #9A9AA6;
+      --line: #2C2C36; --accent: #8C8CF0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.85; font-size: 16px; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 16px 72px; }
+  header { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .mark { width: 26px; height: 18px; position: relative; flex: none; }
+  .mark::before, .mark::after { content: ""; position: absolute; top: 2px; width: 14px; height: 14px; border-radius: 50%; }
+  .mark::before { left: 0; background: var(--accent); }
+  .mark::after { left: 8px; border: 1.5px solid var(--ink); }
+  .brand { font-weight: 700; letter-spacing: -0.01em; font-size: 17px; }
+  h1 { font-size: 30px; line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 6px; }
+  .lead { color: var(--soft); margin: 0 0 28px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 22px; margin-bottom: 14px; }
+  h2 { font-size: 18px; margin: 0 0 12px; letter-spacing: -0.01em; }
+  p { margin: 0 0 12px; color: var(--soft); }
+  p:last-child { margin-bottom: 0; }
+  .contact a.button {
+    display: inline-block; margin-top: 4px; padding: 12px 20px; border-radius: 14px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: none; padding-top: 0; }
+  details:last-of-type { padding-bottom: 0; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "＋"; color: var(--faint); font-weight: 400; flex: none; }
+  details[open] summary::after { content: "－"; }
+  details p { margin-top: 10px; }
+  .todo { background: #FFF3C4; color: #6B5300; border-radius: 4px; padding: 0 4px; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .todo { background: #4A3F12; color: #FFE58A; } }
+  footer { margin-top: 28px; color: var(--faint); font-size: 13px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="mark" aria-hidden="true"></span><span class="brand">Second Thought</span></header>
+
+  <h1>サポート</h1>
+  <p class="lead">Second Thought は、行動経済学と認知心理学の知見から、判断の偏り（バイアス）に気づく力を毎日5分で鍛えるアプリです。</p>
+
+  <div class="card contact">
+    <h2>お問い合わせ</h2>
+    <p>不具合のご報告、ご意見、ご要望はこちらからお送りください。お使いの iPhone の機種、iOS のバージョン、アプリのバージョン（アプリの「設定」に表示）を添えていただけると、調査がスムーズです。</p>
+    <a class="button" href="mailto:［お問い合わせ用メールアドレス］">メールで問い合わせる</a>
+    <p style="margin-top:12px">送信先：<span class="todo">［お問い合わせ用メールアドレス］</span></p>
+  </div>
+
+  <div class="card">
+    <h2>よくある質問</h2>
+
+    <details>
+      <summary>今週のスコアはどう計算されていますか？</summary>
+      <p>その週に解いた問題の正答率と、申告した自信度と結果がどれだけ一致しているか（自信の精度）から、1週間ごとに計算します。前の週の成績は引きずらないので、始めたころに間違えた問題があっても、今の実力と伸びがそのまま表示されます。1週間に3問以上解くとスコアが出ます。</p>
+    </details>
+
+    <details>
+      <summary>回答のたびに「自信」を聞かれるのはなぜですか？</summary>
+      <p>判断の誤りの多くは、知識の不足よりも「分かったつもり」から生まれます。自信度を記録すると、どんな場面で自信を持ちすぎるかが数字で見えるようになります。進捗画面の「自信の精度」で確認できます。</p>
+    </details>
+
+    <details>
+      <summary>機種変更したら記録は引き継げますか？</summary>
+      <p>学習記録はすべて端末の中だけに保存され、運営者のサーバーには送られません。そのため、運営者が記録を移行・復元することはできません。iPhone 本体のバックアップから新しい端末に復元した場合は、記録が引き継がれることがあります。</p>
+    </details>
+
+    <details>
+      <summary>お知らせ（リマインダー）が届きません。</summary>
+      <p>アプリの「設定」でリマインダーがオンになっているか、iPhone の「設定」→「通知」→「Second Thought」で通知が許可されているかをご確認ください。集中モード中は通知が表示されないことがあります。</p>
+    </details>
+
+    <details>
+      <summary>レポートはAIが採点していますか？</summary>
+      <p>現在は、構成（40点）と自己チェック（60点）による自己採点です。AI による講評は今後のアップデートで追加を予定しています。追加する際は、送信する内容をプライバシーポリシーで明示し、同意をいただいてから利用を開始します。</p>
+    </details>
+
+    <details>
+      <summary>学習データを最初からやり直したいです。</summary>
+      <p>アプリの「設定」→「学習データをリセット」を実行すると、すべての記録とレポートが削除され、最初の案内からやり直せます。この操作は元に戻せません。</p>
+    </details>
+
+    <details>
+      <summary>内容の出典を知りたいです。</summary>
+      <p>行動経済学・認知心理学の名著8冊と主要論文をもとに、すべて独自に書き下ろしています。各レッスンの末尾に出典を記載しています。一覧はアプリの「設定」→「教材と出典」でご覧いただけます。</p>
+    </details>
+
+    <details>
+      <summary>振動（触覚フィードバック）を止めたいです。</summary>
+      <p>アプリの「設定」→「触覚フィードバック」をオフにしてください。</p>
+    </details>
+  </div>
+
+  <footer>© 2026 <span class="todo">［運営者名］</span>　・　<a href="privacy.html">プライバシーポリシー</a></footer>
+</div>
+</body>
+</html>
